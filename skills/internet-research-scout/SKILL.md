@@ -66,7 +66,3 @@ Use direct Markdown links, not bare URLs. Do not expose internal search referenc
 - **Landscape map:** identify actors, source material, schools of thought, dependencies, and unresolved questions.
 - **Claim verification:** give the exact claim, verdict, confidence, supporting and opposing evidence, and the narrowest accurate restatement.
 
-## Boundaries
-
-Respect access limits, robots restrictions, paywalls, and copyright. Do not bypass them. Use short quotations only when they add meaning; otherwise paraphrase with attribution. For medical, legal, financial, safety, or similarly high-stakes topics, explicitly distinguish research from professional advice and prioritize authoritative, current sources.
-
