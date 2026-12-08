@@ -1,0 +1,8 @@
+interface:
+  display_name: "Internet Research Scout"
+  short_description: "Produce traceable web research briefs"
+  default_prompt: "Use $internet-research-scout to investigate a topic with sources, contradictions, and uncertainty clearly marked."
+
+policy:
+  allow_implicit_invocation: true
+
